@@ -1,0 +1,12 @@
+{
+  "name": "ResilienceAI",
+  "description": "AI-powered disaster preparedness platform with real-time alerts, personalized emergency plans, and an intelligent survival chatbot.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "AI Chatbot",
+    "Real-time Alerts",
+    "Emergency Planning"
+  ]
+}
